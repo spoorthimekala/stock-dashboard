@@ -5,8 +5,7 @@ I created this to practice data analysis, visualization, and building an end-to-
 
 🚀 Live Demo
 
-(Will be added after deployment)
-https://yourname-stock-dashboard.streamlit.app
+https://stock-dashboard-hwczwgtgttkpsuu9hgwr9b.streamlit.app/
 
 📁 Project Structure
 stock_dashboard/
